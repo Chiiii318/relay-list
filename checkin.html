@@ -493,11 +493,8 @@
           if(!/^https?:\/\//i.test(s)) s = "https://" + s;
           var u;
           try{ u = new URL(s); }catch(e){ return null; }
-          var path = u.pathname || "/";
-          var pageRoutes = /^\/(login|register|sign-?in|sign-?up|home|index|console|dashboard|panel|user|profile|token|topup|setting|playground|chat)\/?$/i;
-          if(path !== "/" && pageRoutes.test(path)) path = "/";
-          if(path !== "/" && path.charAt(path.length-1) === "/") path = path.slice(0,-1);
-          return u.origin + (path === "/" ? "" : path);
+          if(!u.origin || u.origin === "null") return null;
+          return u.origin;
         }
         function hostOf(base){
           try{ return new URL(base).hostname; }catch(e){ return base; }
@@ -988,6 +985,26 @@
 
         /* ---------------- 初始化 ---------------- */
         sites = load();
+        (function migrateUrls(){
+          var changed = false;
+          sites.forEach(function(site){
+            var nu = normalizeBase(site.url);
+            if(nu && nu !== site.url){ site.url = nu; changed = true; }
+            if(Array.isArray(site.backups)){
+              var seen = {}, out = [];
+              site.backups.forEach(function(b){
+                var nb = normalizeBase(b);
+                if(!nb || nb === site.url || seen[nb]) return;
+                seen[nb] = true;
+                out.push(nb);
+                if(nb !== b) changed = true;
+              });
+              if(out.length !== site.backups.length) changed = true;
+              site.backups = out;
+            }
+          });
+          if(changed) save();
+        })();
         if(!sites.length) showForm(true);
         render();
       })();
