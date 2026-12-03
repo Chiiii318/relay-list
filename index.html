@@ -102,7 +102,20 @@ header{padding-bottom:18px;border-bottom-color:#dedbcf}.wordmark{font-size:19px;
 .fav-ico{display:inline-block;font-size:14px;line-height:1}.fav.pop .fav-ico{animation:favpop .5s cubic-bezier(.3,1.6,.5,1)}
 @keyframes favpop{0%{transform:scale(.6) rotate(-20deg)}60%{transform:scale(1.35) rotate(8deg)}100%{transform:none}}
 .card[data-fav="1"]{border-color:#e6dcc3}
-.bcard{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:20px 22px 16px;margin-top:14px}.btop{display:flex;justify-content:space-between;align-items:center;gap:12px}.btitle{font-size:18px;font-weight:740;letter-spacing:-.02em;margin:16px 0 4px}.bdesc{font-size:13px;color:#62665d;line-height:1.75;margin:0}.bremain{display:flex;align-items:baseline;gap:8px;margin:16px 0 6px}.bremain b{font-size:38px;font-weight:760;letter-spacing:-.05em;line-height:1}.bremain span{font-size:12px;color:#6f746b}.bbar{height:8px;border-radius:99px;background:#efeee8;overflow:hidden}.bbar i{display:block;height:100%;width:30%;background:var(--accent);border-radius:99px}.bfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid #efeee8;padding-top:13px;margin-top:15px}.bupd{font-size:12px;color:#7a7f76}.bgo{font-size:13px;font-weight:750;color:#fff;background:var(--accent);padding:8px 15px;border-radius:9px;white-space:nowrap}.bgo b{font-weight:400}.bgo:hover{opacity:.85}.bempty{color:#7a7f76;font-size:13px;margin:18px 2px 6px}.bsubs{display:flex;gap:8px;margin:14px 0 2px}.bsub{border:1px solid var(--line);background:var(--paper);border-radius:99px;padding:6px 14px;font-size:12px;font-weight:700;color:#405848;cursor:pointer}.bsub.active{background:#1d1f1c;color:#fff;border-color:#1d1f1c}</style><script defer src="https://cloud.umami.is/script.js" data-website-id="273bdac5-141b-4914-a21e-ccd8a282c8e5"></script>
+.bcard{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:20px 22px 16px;margin-top:14px}.btop{display:flex;justify-content:space-between;align-items:center;gap:12px}.btitle{font-size:18px;font-weight:740;letter-spacing:-.02em;margin:16px 0 4px}.bdesc{font-size:13px;color:#62665d;line-height:1.75;margin:0}.bremain{display:flex;align-items:baseline;gap:8px;margin:16px 0 6px}.bremain b{font-size:38px;font-weight:760;letter-spacing:-.05em;line-height:1}.bremain span{font-size:12px;color:#6f746b}.bbar{height:8px;border-radius:99px;background:#efeee8;overflow:hidden}.bbar i{display:block;height:100%;width:30%;background:var(--accent);border-radius:99px}.bfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid #efeee8;padding-top:13px;margin-top:15px}.bupd{font-size:12px;color:#7a7f76}.bgo{font-size:13px;font-weight:750;color:#fff;background:var(--accent);padding:8px 15px;border-radius:9px;white-space:nowrap}.bgo b{font-weight:400}.bgo:hover{opacity:.85}.bempty{color:#7a7f76;font-size:13px;margin:18px 2px 6px}.bsubs{display:flex;gap:8px;margin:14px 0 2px}.bsub{border:1px solid var(--line);background:var(--paper);border-radius:99px;padding:6px 14px;font-size:12px;font-weight:700;color:#405848;cursor:pointer}.bsub.active{background:#1d1f1c;color:#fff;border-color:#1d1f1c}
+.pop-overlay{position:fixed;inset:0;background:rgba(24,26,23,.45);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);display:flex;align-items:center;justify-content:center;padding:20px;z-index:200}
+.pop-overlay[hidden]{display:none}
+.pop-card{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);max-width:430px;width:100%;padding:26px 26px 22px;animation:popin .35s cubic-bezier(.3,1.3,.5,1)}
+@keyframes popin{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.pop-x{position:absolute;top:8px;right:10px;border:0;background:transparent;font-size:22px;line-height:1;color:#8b8a80;cursor:pointer;padding:6px}
+.pop-kicker{font-size:11px;font-weight:700;letter-spacing:.14em;color:#92764c;margin-bottom:8px}
+.pop-title{font-size:20px;font-weight:760;letter-spacing:-.02em;line-height:1.35}
+.pop-desc{font-size:13.5px;color:#62665d;line-height:1.8;margin:10px 0 18px}
+.pop-actions{display:flex;gap:10px}
+.pop-go{flex:1;background:var(--accent);color:#fff;border:0;border-radius:10px;padding:11px 16px;font-size:14px;font-weight:750;cursor:pointer}
+.pop-go:hover{opacity:.88}
+.pop-ok{background:transparent;border:1px solid var(--line);color:#405848;border-radius:10px;padding:11px 18px;font-size:14px;font-weight:700;cursor:pointer}
+</style><script defer src="https://cloud.umami.is/script.js" data-website-id="273bdac5-141b-4914-a21e-ccd8a282c8e5"></script>
 </head><body><div class="wrap">
 <header><a class="brand" href="#sites"><span class="wordmark">chichi.</span><span class="brand-divider">/</span><span>RELAY LIST</span></a><div class="hright"><span class="headnote">A CONSIDERED DIRECTORY &nbsp; / &nbsp; 2026</span></div></header>
 <div id="vs">
@@ -200,5 +213,21 @@ clearSearch.addEventListener('click',()=>{search.value='';filter='all';buttons.f
 
 <script>
 document.addEventListener('click',function(e){var a=(e.target&&e.target.closest)?e.target.closest('a'):null;if(a&&a.href&&a.host&&a.host!==window.location.host&&window.umami){umami.track('outbound-link-click',{url:a.href});}});
+</script>
+
+<div class="pop-overlay" id="benefitPop" hidden>
+  <div class="pop-card" role="dialog" aria-modal="true" aria-labelledby="popTitle">
+    <button type="button" class="pop-x" id="popClose" aria-label="关闭">&times;</button>
+    <div class="pop-kicker">新朋友先看这里</div>
+    <div class="pop-title" id="popTitle">限免和折扣，都在「福利」页签里</div>
+    <p class="pop-desc">很多朋友没注意到顶部这个页签。现在能领的：酒栈公益分组（每晚开放）、叽歪歪每日免费池（GLM、DeepSeek 各 20 次）、宅恋公益模型，还有星期五、酒栈、橘子的充值折扣。</p>
+    <div class="pop-actions">
+      <button type="button" class="pop-go" id="popGo">去看看福利</button>
+      <button type="button" class="pop-ok" id="popOk">知道了</button>
+    </div>
+  </div>
+</div>
+<script>
+(function(){var KEY='chichi.benefitPop.v1';var pop=document.getElementById('benefitPop');if(!pop)return;var seen=false;try{seen=!!localStorage.getItem(KEY)}catch(e){}if(seen)return;function close(){pop.hidden=true;try{localStorage.setItem(KEY,'1')}catch(e){}}setTimeout(function(){pop.hidden=false},700);document.getElementById('popClose').addEventListener('click',close);document.getElementById('popOk').addEventListener('click',close);pop.addEventListener('click',function(e){if(e.target===pop)close()});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!pop.hidden)close()});document.getElementById('popGo').addEventListener('click',function(){close();var b=document.getElementById('fBenefit');if(b)b.click();window.scrollTo({top:0,behavior:'smooth'});});})();
 </script>
 </body></html>
