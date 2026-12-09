@@ -137,7 +137,6 @@ header{padding-bottom:18px;border-bottom-color:#dedbcf}.wordmark{font-size:19px;
 <div id="benefitsView" style="display:none">
 <div class="notice"><span class="notice-icon">!</span><div><strong>说明：</strong>因为站子太多，没办法把所有站子的福利都收全，这里写的都是我本人也在用的福利。剩余次数是我在站内实际看到的，会不定期更新；名额领完或规则有变，以各站官方为准。</div></div>
 <div class="bsubs"><button type="button" class="bsub active" data-bfilter="all">全部</button><button type="button" class="bsub" data-bfilter="recharge">充值</button><button type="button" class="bsub" data-bfilter="free">限免</button><button type="button" class="bsub" data-bfilter="special">特价</button><button type="button" class="bsub" data-bfilter="double12">双十二</button></div>
-<article class="bcard" data-bcat="free"><div class="btop"><div class="identity"><span class="avatar">初</span><div><div class="name">初恋</div><div class="domain">试吃 ¥0.5 · 有签到</div></div></div><span class="status yes">限免</span></div><div class="btitle">生图模型限免 · 限时两小时</div><p class="bdesc">所有生图模型免费，限时两小时，手快有。</p><div class="bfoot"><span class="bupd">活动时间：12月9日 19:41 – 21:41</span><a class="bgo" href="https://api.hicode.me/sign-up?aff=xhzN" target="_blank" rel="noopener">去看看 <b>↗</b></a></div></article>
 <article class="bcard" data-bcat="free"><div class="btop"><div class="identity"><span class="avatar">B</span><div><div class="name">Bazi</div><div class="domain">试吃 ¥1.5 · 有签到</div></div></div><span class="status yes">限免</span></div><div class="btitle">1000 积分红包</div><p class="bdesc">官网正在发 1000 积分红包，官网可领；需账号之前有过调用才可以领。</p><div class="bremain"><b>1000 积分</b><span>· 折合人民币 ¥100</span></div><div class="bfoot"><span class="bupd">官网领取</span><a class="bgo" href="https://api.baziapi.xyz/?aff=JmYB" target="_blank" rel="noopener">去看看 <b>↗</b></a></div></article>
 <article class="bcard" data-bcat="special"><div class="btop"><div class="identity"><span class="avatar">l</span><div><div class="name">love</div><div class="domain">试吃 ¥1 · 有签到</div></div></div><span class="status yes">特价</span></div><div class="btitle">新站特价 · Gemini 4 系列</div><p class="bdesc">新站特惠，活动最后三天（按次计价）：gemini-4-argon、gemini-4-carbon、gemini-4-neon、gemini-4-hydrogen 四款均为 ¥0.06/次。</p><div class="bremain"><b>¥0.06/次</b><span>· Gemini 4 四款同价</span></div><div class="bfoot"><span class="bupd">活动时间：12月9日 – 12月11日</span><a class="bgo" href="https://loveapi.fun/register?aff=FGXBHMYN6CA8" target="_blank" rel="noopener">去看看 <b>↗</b></a></div></article>
 <article class="bcard" data-bcat="recharge"><div class="btop"><div class="identity"><span class="avatar">懒</span><div><div class="name">懒鱼</div><div class="domain">试吃 ¥1 · 无签到</div></div></div><span class="status yes">充值</span></div><div class="btitle">限时充值优惠</div><p class="bdesc">充值满减：充 ¥100 减 ¥20，充 ¥20 减 ¥4。</p><div class="bfoot"><span class="bupd">活动时间：至 12月12日（周六）结束</span><a class="bgo" href="https://api.lazyfish.vip/sign-up?aff=nPkj" target="_blank" rel="noopener">去看看 <b>↗</b></a></div></article>
@@ -225,46 +224,6 @@ clearSearch.addEventListener('click',()=>{search.value='';filter='all';buttons.f
 
 <script>
 document.addEventListener('click',function(e){var a=(e.target&&e.target.closest)?e.target.closest('a'):null;if(a&&a.href&&a.host&&a.host!==window.location.host&&window.umami){umami.track('outbound-link-click',{url:a.href});}});
-</script>
-
-<style>
-.pop-list{display:flex;flex-direction:column;gap:8px;margin:12px 0 18px}
-.pop-item{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
-.pop-item b{font-size:14.5px;white-space:nowrap}
-.pop-item span{flex:1;font-size:12.5px;color:#62665d;line-height:1.5}
-.pop-item i{font-style:normal;color:var(--accent);font-weight:700}
-</style>
-<div class="pop-overlay" id="flashPop" style="display:none">
-  <div class="pop-card">
-    <button class="pop-x" id="flashPopX" aria-label="关闭">×</button>
-    <div class="pop-kicker">限时活动</div>
-    <div class="pop-title">两个限时活动，正在进行</div>
-    <div class="pop-list">
-      <a class="pop-item" data-exp="2026-12-09T21:41:00+08:00" href="https://api.hicode.me/sign-up?aff=xhzN" target="_blank" rel="noopener"><b>初恋</b><span>所有生图模型免费两小时 · 到今晚 21:41</span><i>↗</i></a>
-      <a class="pop-item" href="https://api.baziapi.xyz/?aff=JmYB" target="_blank" rel="noopener"><b>Bazi</b><span>1000 积分红包（折合 ¥100），需之前有过调用，官网可领</span><i>↗</i></a>
-    </div>
-    <div class="pop-actions"><button class="pop-ok" id="flashPopOk" style="flex:1">知道了</button></div>
-  </div>
-</div>
-<script>
-(function(){
-  var KEY='rlpop_20261209_flash';
-  try{ if(localStorage.getItem(KEY)) return; }catch(e){}
-  var pop=document.getElementById('flashPop');
-  if(!pop) return;
-  var now=Date.now(), visible=0;
-  pop.querySelectorAll('.pop-item').forEach(function(el){
-    var exp=el.getAttribute('data-exp');
-    if(exp && now>new Date(exp).getTime()){ el.style.display='none'; }
-    else visible++;
-  });
-  if(!visible) return;
-  pop.style.display='flex';
-  function close(){ pop.style.display='none'; try{ localStorage.setItem(KEY,'1'); }catch(e){} }
-  pop.addEventListener('click',function(e){ if(e.target===pop) close(); });
-  document.getElementById('flashPopOk').addEventListener('click',close);
-  document.getElementById('flashPopX').addEventListener('click',close);
-})();
 </script>
 
 </body></html>
