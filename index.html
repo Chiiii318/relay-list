@@ -193,6 +193,7 @@ const sites=[
 {name:"银杏",domain:"star.taikoapi.com",status:"yes",tags:["试吃 ¥2"],url:"https://star.taikoapi.com/sign-up?aff=ktgb"},
 {name:"芙卡卡",domain:"api.fuka.win",status:"no",tags:["试吃 ¥4.5","充值比例 1:33.33"],url:"https://api.fuka.win/sign-up?aff=nazu"},
 {name:"AnAn",domain:"api.waianan.com",status:"no",label:"12月15日开放注册",tags:["试吃 ¥0.5"],url:"https://api.waianan.com/sign-up?aff=UBgK"},
+{name:"星河",domain:"ai.xingheai.cc",status:"no",tags:["试吃 ¥1.5"],note:"试吃 ¥1.5：注册 ¥0.5，用邀请链接注册再得 ¥1。",url:"https://ai.xingheai.cc/sign-up?aff=jkOj"},
 {name:"卡皮巴拉",domain:"api.kapibala.asia",status:"yes",tags:["试吃 ¥0.6","充值比例 1:3.33"],url:"https://api.kapibala.asia/sign-up?aff=ZIlT"},
 {name:"passion",domain:"api.passionapi.com",status:"yes",tags:["签到门槛高","试吃 ¥3"],note:"试吃 ¥3（站内 $15，按充值比例 1:5 换算）：个人设置页点「领取试吃」，验证过的数字 QQ 邮箱账号可直接申请。签到资格：累计充值满 ¥50 或累计消费满 ¥25；有资格后还需今日调用满 5 次 API 才能签到。",url:"https://api.passionapi.com/register?aff=VEP9EBZKQ3BS"},
 {name:"Nova",domain:"once-cf.novai.su",status:"no",tags:["试吃 33 次调用"],url:"https://once-cf.novai.su/sign-up?aff=X545"},
@@ -295,8 +296,7 @@ const sites=[
 {name:"Noir",domain:"noir.blacknoir.cn",status:"yes",label:"已关闭注册",tags:["有试吃",{deal:"累充 ¥60 升 VIP，全场 92 折"}],url:"https://noir.blacknoir.cn/sign-up?aff=1B5N"},
 {name:"星期五",domain:"cn.fri5.top",status:"yes",label:"已关闭注册",tags:["签到需充值满 ¥5","试吃 ¥2"],url:"https://cn.fri5.top/sign-up?aff=XkzT"},
 {name:"信书",domain:"api.astroflowing.com",status:"no",label:"已关闭注册",tags:["试吃 ¥0.2"],url:"https://api.astroflowing.com/sign-up?aff=IDDH"},
-{name:"rua",domain:"api.rua.chat",status:"yes",label:"已关闭注册",tags:[],url:"https://api.rua.chat/sign-up?aff=nXvq"},
-{name:"星河",domain:"ai.xingheai.cc",status:"no",label:"已关闭注册",tags:["试吃 ¥1.5"],note:"试吃 ¥1.5：注册 ¥0.5，用邀请链接注册再得 ¥1。",url:"https://ai.xingheai.cc/sign-up?aff=jkOj"}
+{name:"rua",domain:"api.rua.chat",status:"yes",label:"已关闭注册",tags:[],url:"https://api.rua.chat/sign-up?aff=nXvq"}
 ];
 const $=id=>document.getElementById(id),pad=n=>String(n).padStart(2,'0'),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const cardsEl=$('cards'),search=$('search'),empty=$('empty'),clearSearch=$('clearSearch'),buttons=[...document.querySelectorAll('.filter')];
