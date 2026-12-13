@@ -191,10 +191,10 @@ header{padding-bottom:18px;border-bottom-color:#dedbcf}.wordmark{font-size:19px;
 // 数组按名称拼音首字母排列。t 里的 {deal:"…"} 表示限时/活动类优惠（金色标签）。
 const sites=[
 {name:"AnAn",domain:"api.waianan.com",status:"no",label:"12月15日开放注册",tags:["试吃 ¥0.5"],url:"https://api.waianan.com/sign-up?aff=UBgK"},
+{name:"艾莉丝",domain:"api.ailisi.uk",status:"yes",tags:["试吃 ¥2"],note:"试吃 ¥2：需要进群领取。",url:"https://api.ailisi.uk/sign-up?aff=VoFk"},
 {name:"1GG",domain:"1ggai.top",status:"yes",tags:["试吃 ¥6"],note:"试吃 ¥6：注册即得。",url:"https://1ggai.top/register?aff=ZWPNEMFNY8X2"},
 {name:"Bazi",domain:"api.baziapi.xyz",status:"yes",label:"有签到 · 有门槛",tags:["试吃 ¥1.5","签到需累计实付满 ¥10"],note:"试吃共 ¥1.5（站内额度 15，按充值比例 1:10 换算）：新用户注册答 5 题得 ¥1（10💰），邀请人得 ¥0.5（5💰），好友通关后即时到账。签到：累计实付满 ¥10 永久解锁，每日 1 次，随机得 0.10~5.00💰 算力（约 ¥0.01~¥0.50）。满额大转盘：累计实付满 ¥20 解锁，之后单笔充值 ≥¥10 得 1 次抽奖，奖池含积分直充、全场 9/8 折券（24 小时生效）、充值 +15%/+25% 加赠券。",url:"https://api.baziapi.xyz/?aff=JmYB"},
 {name:"大米饭",domain:"damifan.xyz",status:"yes",tags:["试吃 ¥2"],note:"VIP：充值 ¥38 得 1 个月 VIP，全场模型 95 折；SVIP：充值 ¥68 得 1 个月 SVIP，全场模型 88 折；身份到期后每月低消满 ¥30 可自动延续。米饭日（每周六、日）：当周全站使用量前三名的模型 6 折，可叠加 VIP/SVIP 折扣。",url:"https://damifan.xyz/sign-up?aff=pDPB"},
-{name:"six",domain:"api.sixai.cc",status:"yes",label:"有签到 · 有门槛",tags:["试吃 ¥0.5","需通过邀请链接注册才有试吃","签到需本周充值满 5 或历史兑换满 100"],url:"https://api.sixai.cc/sign-up?aff=wUnp"},
 {name:"信书",domain:"api.astroflowing.com",status:"no",tags:["无试吃"],url:"https://api.astroflowing.com/sign-up?aff=IDDH"},
 {name:"星河",domain:"ai.xingheai.cc",status:"no",tags:["试吃 ¥1.5"],note:"试吃 ¥1.5：注册 ¥0.5，用邀请链接注册再得 ¥1。",url:"https://ai.xingheai.cc/sign-up?aff=jkOj"},
 {name:"芙卡卡",domain:"api.fuka.win",status:"no",tags:["试吃 ¥4.5","充值比例 1:33.33"],url:"https://api.fuka.win/sign-up?aff=nazu"},
@@ -238,7 +238,7 @@ const sites=[
 {name:"小汐",domain:"faxiaoxi.yunimi.org",status:"no",tags:["试吃 ¥1.25","充值比例 1:120"],url:"https://faxiaoxi.yunimi.org/sign-up?aff=KiE1"},
 {name:"stone",domain:"stoneai.fun",status:"yes",tags:["试吃 ¥1"],url:"https://www.stoneai.fun/sign-up?aff=atSR"},
 {name:"电子蝴蝶",domain:"api.ebutterfly.cc",status:"no",tags:["试吃 ¥1"],url:"https://api.ebutterfly.cc/sign-up?aff=0QKJ"},
-{name:"空悲切",domain:"空悲惬.com",status:"no",tags:["试吃 ¥1"],url:"https://xn--vduyey89e.com/sign-up?aff=ntG6"},
+{name:"空悲切",domain:"空悲惬.com",status:"no",tags:["试吃 ¥1"],url:"https://api.xn--lbr707ayot.com/sign-up?aff=ntG6"},
 {name:"奇异果",domain:"www.qiyiguo.uk",status:"yes",label:"每日抽奖 · 有门槛",tags:["抽奖需前一天 API 调用 ≥10 次","试吃 ¥4","使用邀请链接额外获试吃 ¥2"],note:"试吃共 ¥4：注册得 ¥2，用邀请链接注册额外得 ¥2，领取需进群。",url:"https://www.qiyiguo.uk/sign-up?aff=N8Wz"},
 {name:"Fox/HopLoom",domain:"hoploom.com",status:"yes",tags:["试吃 ¥2"],note:"试吃 ¥2。",url:"https://hoploom.com/sign-up?aff=0eWB60"},
 {name:"白柚猫",domain:"api.baiyounico.xyz",status:"yes",tags:["试吃 ¥0.5"],note:"试吃 ¥0.5。福利分组：gemini-4-argon / carbon / neon ¥0.06/次，gemini-3.8-flash ¥0.008/次。",url:"https://api.baiyounico.xyz/sign-up?aff=GipQ"},
@@ -302,6 +302,7 @@ const sites=[
 {name:"Noir",domain:"noir.blacknoir.cn",status:"yes",label:"已关闭注册",tags:["有试吃",{deal:"累充 ¥60 升 VIP，全场 92 折"}],url:"https://noir.blacknoir.cn/sign-up?aff=1B5N"},
 {name:"星期五",domain:"cn.fri5.top",status:"yes",label:"已关闭注册",tags:["签到需充值满 ¥5","试吃 ¥2"],url:"https://cn.fri5.top/sign-up?aff=XkzT"},
 {name:"rua",domain:"api.rua.chat",status:"yes",label:"已关闭注册",tags:[],url:"https://api.rua.chat/sign-up?aff=nXvq"}
+{name:"six",domain:"api.sixai.cc",status:"yes",label:"已关闭注册",tags:["试吃 ¥0.5","需通过邀请链接注册才有试吃","签到需本周充值满 5 或历史兑换满 100"],url:"https://api.sixai.cc/sign-up?aff=wUnp"},
 ];
 const $=id=>document.getElementById(id),pad=n=>String(n).padStart(2,'0'),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const cardsEl=$('cards'),search=$('search'),empty=$('empty'),clearSearch=$('clearSearch'),buttons=[...document.querySelectorAll('.filter')];
