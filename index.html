@@ -173,7 +173,6 @@ header{padding-bottom:18px;border-bottom-color:#dedbcf}.wordmark{font-size:19px;
 // 新增站点只需在此数组加一项，统计、筛选计数、头像都会自动更新。
 // 数组按名称拼音首字母排列。t 里的 {deal:"…"} 表示限时/活动类优惠（金色标签）。
 const sites=[
-{name:"AnAn",domain:"api.waianan.com",status:"no",label:"12月15日开放注册",tags:["试吃 ¥0.5"],url:"https://api.waianan.com/sign-up?aff=UBgK"},
 {name:"Axo",domain:"axoai.cc",status:"no",label:"每日抽奖 · 有门槛",tags:["试吃 ¥3","需进群领取","抽奖需充值 5 元"],note:"试吃 ¥3 需进群领取。",url:"https://axoai.cc/sign-up?aff=tK3Q"},
 {name:"千岛",domain:"api2.qiandao.mom",status:"no",tags:["试吃 ¥0.5","充值比例 1:100"],url:"https://api2.qiandao.mom/sign-up?aff=T49C"},
 {name:"Nova",domain:"once-cf.novai.su",status:"no",tags:["试吃 33 次调用"],url:"https://once-cf.novai.su/sign-up?aff=X545"},
@@ -287,7 +286,8 @@ const sites=[
 {name:"six",domain:"api.sixai.cc",status:"yes",label:"已关闭注册",tags:["试吃 ¥0.5","需通过邀请链接注册才有试吃","签到需本周充值满 5 或历史兑换满 100"],url:"https://api.sixai.cc/sign-up?aff=wUnp"},
 {name:"1GG",domain:"1ggai.top",status:"yes",label:"已关闭注册",tags:["试吃 ¥6"],note:"试吃 ¥6：注册即得。",url:"https://1ggai.top/register?aff=ZWPNEMFNY8X2"},
 {name:"nodex",domain:"nodexapi.it.com",status:"yes",label:"已关闭注册",tags:["试吃 ¥1",{deal:"11 月周卡 8–9 折，兑换可抽奖"}],url:"https://nodexapi.it.com/sign-up?aff=V7Uu"},
-{name:"Bazi",domain:"api.baziapi.xyz",status:"yes",label:"已关闭注册",tags:["试吃 ¥1.5","签到需累计实付满 ¥10"],note:"试吃共 ¥1.5（站内额度 15，按充值比例 1:10 换算）：新用户注册答 5 题得 ¥1（10💰），邀请人得 ¥0.5（5💰），好友通关后即时到账。签到：累计实付满 ¥10 永久解锁，每日 1 次，随机得 0.10~5.00💰 算力（约 ¥0.01~¥0.50）。满额大转盘：累计实付满 ¥20 解锁，之后单笔充值 ≥¥10 得 1 次抽奖，奖池含积分直充、全场 9/8 折券（24 小时生效）、充值 +15%/+25% 加赠券。",url:"https://api.baziapi.xyz/?aff=JmYB"}
+{name:"Bazi",domain:"api.baziapi.xyz",status:"yes",label:"已关闭注册",tags:["试吃 ¥1.5","签到需累计实付满 ¥10"],note:"试吃共 ¥1.5（站内额度 15，按充值比例 1:10 换算）：新用户注册答 5 题得 ¥1（10💰），邀请人得 ¥0.5（5💰），好友通关后即时到账。签到：累计实付满 ¥10 永久解锁，每日 1 次，随机得 0.10~5.00💰 算力（约 ¥0.01~¥0.50）。满额大转盘：累计实付满 ¥20 解锁，之后单笔充值 ≥¥10 得 1 次抽奖，奖池含积分直充、全场 9/8 折券（24 小时生效）、充值 +15%/+25% 加赠券。",url:"https://api.baziapi.xyz/?aff=JmYB"},
+{name:"AnAn",domain:"api.waianan.com",status:"no",label:"注册未开放",tags:["试吃 ¥0.5"],url:"https://api.waianan.com/sign-up?aff=UBgK"}
 ];
 const $=id=>document.getElementById(id),pad=n=>String(n).padStart(2,'0'),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const cardsEl=$('cards'),search=$('search'),empty=$('empty'),clearSearch=$('clearSearch'),buttons=[...document.querySelectorAll('.filter')];
