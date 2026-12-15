@@ -306,8 +306,8 @@ function trialScore(s){for(const t of s.tags){if(typeof t==='string'){const m=t.
 cards.forEach((card,i)=>{
  const s=sites[i],detail=document.createElement('div');
  detail.className='card-detail';
- const perks=s.tags.filter(t=>typeof t==='string'&&!/^试吃/.test(t)&&t!=='有试吃').concat(s.tags.filter(t=>typeof t==='object').map(t=>t.deal));
- const trial=s.tags.find(t=>typeof t==='string'&&(/^试吃/.test(t)||t==='有试吃'));
+ const perks=s.tags.filter(t=>typeof t==='string'&&!/^试吃/.test(t)&&t!=='有试吃'&&t!=='无试吃').concat(s.tags.filter(t=>typeof t==='object').map(t=>t.deal));
+ const trial=s.tags.find(t=>typeof t==='string'&&(/^试吃/.test(t)||t==='有试吃'||t==='无试吃'));
  detail.innerHTML='<p><strong>福利记录：</strong><br>'+[trial||'未注明试吃额度',...perks].map(x=>esc(x)).join('<br>')+'</p>'+(s.note?'<p><strong>说明：</strong>'+esc(s.note)+'</p>':'');
  const actions=document.createElement('div');actions.className='card-actions';
  const toggle=document.createElement('button');toggle.type='button';toggle.className='detail-toggle';const dc=[];if(s.tags.some(t=>typeof t==='object'))dc.push('常驻活动');if(s.tags.some(t=>typeof t==='object'&&/VIP|SVIP/.test(t.deal)))dc.push('VIP 折扣');if(s.note)dc.push('试吃说明');const tgl=dc.length?'查看福利说明（含'+dc.join('、')+'）+':'查看福利说明 +';toggle.textContent=tgl;toggle.setAttribute('aria-expanded','false');
