@@ -238,10 +238,8 @@ const sites=[
 {name:"piu酱",domain:"piu.cafe",status:"yes",tags:["试吃 ¥0.4","充值比例 1:10",{deal:"邀满 100 人或直充 ¥66、累充 ¥88 升 SVIP，95 折"}],note:"试吃共 4 额度 = ¥0.4（按充值比例 1:10 换算）：注册 2 额度 + 用邀请链接注册额外 2 额度。",url:"https://piu.cafe/sign-up?aff=WltM"},
 {name:"初恋",domain:"api.hicode.me",status:"yes",tags:["试吃 ¥0.5","充值比例 1:100"],url:"https://api.hicode.me/sign-up?aff=xhzN"},
 {name:"晚晚舟",domain:"wanwanzhou.top",status:"yes",label:"有签到 · 有门槛",tags:["试吃 ¥1","签到需邀请 10 人或充值 20"],url:"https://wanwanzhou.top/register?aff=G6BKNXNNYL5M"},
-{name:"茉莉冰茶",domain:"a.molibingcha.xyz",status:"yes",tags:["试吃 ¥1","另有每日抽奖（有门槛）"],note:"每日签到是普通签到；另有每日抽奖（有门槛），两项分开。",url:"https://a.molibingcha.xyz/sign-up?aff=S8oE"},
 {name:"吾爱",domain:"api.wuai.pet",status:"no",tags:["试吃 ¥0.4","充值比例 1:50"],url:"https://api.wuai.pet/register?aff=ZhZm"},
 {name:"本初",domain:"benchuapi.com",status:"yes",tags:["试吃 ¥0.5"],note:"试吃 ¥0.5。",url:"https://benchuapi.com/sign-up?aff=hkjo"},
-{name:"Bazi",domain:"api.baziapi.xyz",status:"yes",label:"有签到 · 有门槛",tags:["试吃 ¥1.5","签到需累计实付满 ¥10"],note:"试吃共 ¥1.5（站内额度 15，按充值比例 1:10 换算）：新用户注册答 5 题得 ¥1（10💰），邀请人得 ¥0.5（5💰），好友通关后即时到账。签到：累计实付满 ¥10 永久解锁，每日 1 次，随机得 0.10~5.00💰 算力（约 ¥0.01~¥0.50）。满额大转盘：累计实付满 ¥20 解锁，之后单笔充值 ≥¥10 得 1 次抽奖，奖池含积分直充、全场 9/8 折券（24 小时生效）、充值 +15%/+25% 加赠券。",url:"https://api.baziapi.xyz/?aff=JmYB"},
 {name:"启明星",domain:"cn.qimingx.net",status:"no",tags:["试吃 ¥1",{deal:"充值满 ¥188 升 VIP，全场 97 折"}],url:"https://cn.qimingx.net/sign-up?aff=4cD2"},
 {name:"月栖",domain:"yueqiai.top",status:"yes",label:"有签到",tags:["签到需前一天调用 API","试吃 ¥1.5",{deal:"累充 ¥50 升 VIP"}],url:"https://yueqiai.top/sign-up?aff=BKYk"},
 {name:"似的小饭锅",domain:"relay.qianyuan.online",status:"no",tags:["试吃 ¥1.2"],url:"https://relay.qianyuan.online/sign-up?aff=fMj8"},
@@ -291,6 +289,8 @@ const sites=[
 {name:"12",domain:"api.12ai.org",status:"no",label:"已关闭注册",tags:["无试吃","充值比例 1:1"],url:"https://api.12ai.org/sign-up?aff=ICNf"},
 {name:"酒栈",domain:"api.jiuzhan.top",status:"yes",label:"已关闭注册",tags:["签到需前一天 API 调用 10 次","试吃 ¥2"],note:"试吃 ¥2：注册 ¥1 + 用邀请链接注册 ¥1。",url:"https://api.jiuzhan.top/sign-up?aff=gmwn"},
 {name:"折光",domain:"zheguang.top",status:"no",label:"已关闭注册",tags:["试吃 ¥1"],url:"https://zheguang.top/register?aff=DR5AE7ZWAPYP"},
+{name:"Bazi",domain:"api.baziapi.xyz",status:"yes",label:"已关闭注册",tags:["试吃 ¥1.5","签到需累计实付满 ¥10"],note:"试吃共 ¥1.5（站内额度 15，按充值比例 1:10 换算）：新用户注册答 5 题得 ¥1（10💰），邀请人得 ¥0.5（5💰），好友通关后即时到账。签到：累计实付满 ¥10 永久解锁，每日 1 次，随机得 0.10~5.00💰 算力（约 ¥0.01~¥0.50）。满额大转盘：累计实付满 ¥20 解锁，之后单笔充值 ≥¥10 得 1 次抽奖，奖池含积分直充、全场 9/8 折券（24 小时生效）、充值 +15%/+25% 加赠券。",url:"https://api.baziapi.xyz/?aff=JmYB"},
+{name:"茉莉冰茶",domain:"a.molibingcha.xyz",status:"yes",label:"已关闭注册",tags:["试吃 ¥1","另有每日抽奖（有门槛）"],note:"每日签到是普通签到；另有每日抽奖（有门槛），两项分开。",url:"https://a.molibingcha.xyz/sign-up?aff=S8oE"},
 {name:"AnAn",domain:"api.waianan.com",status:"no",label:"注册未开放",tags:["试吃 ¥0.5"],url:"https://api.waianan.com/sign-up?aff=UBgK"}
 ];
 const $=id=>document.getElementById(id),pad=n=>String(n).padStart(2,'0'),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
