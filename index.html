@@ -168,6 +168,8 @@ header{padding-bottom:18px;border-bottom-color:#dedbcf}.wordmark{font-size:19px;
 // 新增站点只需在此数组加一项，统计、筛选计数、头像都会自动更新。
 // 数组按名称拼音首字母排列。t 里的 {deal:"…"} 表示限时/活动类优惠（金色标签）。
 const sites=[
+{name:"大肘子",domain:"api.eppppp.top",status:"yes",tags:["试吃 ¥1.5","使用邀请链接额外获试吃 ¥1"],note:"试吃共 ¥1.5：注册得 ¥0.5，用邀请链接注册额外得 ¥1。",url:"https://api.eppppp.top/sign-up?aff=NkcX"},
+{name:"鹊桥",domain:"queqiaoapi.com",status:"no",tags:["试吃待确认"],url:"https://queqiaoapi.com/sign-up?aff=y2OV"},
 {name:"溯星",domain:"sxhh.online",status:"yes",tags:["试吃 ¥1.5","需进群领取"],note:"试吃 ¥1.5：注册 ¥1＋邀请链接 ¥0.5，需进群领取。",url:"https://sxhh.online/sign-up?aff=zjiH"},
 {name:"Timo",domain:"api.timoapi.com",status:"yes",tags:["试吃待确认"],url:"https://api.timoapi.com/sign-up?invite=HKPt4B5UbPQe"},
 {name:"tacklekey",domain:"tacklekey.com",status:"yes",tags:["试吃 ¥1"],url:"https://tacklekey.com/sign-up?aff=7vNO"},
@@ -208,22 +210,19 @@ const sites=[
 {name:"piu酱",domain:"piu.cafe",status:"yes",tags:["试吃 ¥0.4","充值比例 1:10",{deal:"邀满 100 人或直充 ¥66、累充 ¥88 升 SVIP，95 折"}],note:"试吃共 4 额度 = ¥0.4（按充值比例 1:10 换算）：注册 2 额度 + 用邀请链接注册额外 2 额度。",url:"https://piu.cafe/sign-up?aff=WltM"},
 {name:"猫薄荷",domain:"pr.nyoru.com",status:"yes",tags:["试吃 ¥0.5","充值比例 1:10"],url:"https://pr.nyoru.com/sign-up?aff=SljA"},
 {name:"YumeTalk",domain:"yumetalk.cloud",status:"yes",tags:["试吃 ¥1"],note:"试吃 ¥1。",url:"https://yumetalk.cloud/sign-up?aff=WNZV"},
-{name:"16z",domain:"api16z.com",status:"no",tags:["试吃 ¥0.5"],url:"https://api16z.com/sign-up?aff=a02I"},
 {name:"糖果铺",domain:"supercandy.love",status:"yes",label:"有签到 · 有门槛",tags:["试吃 ¥1.5","签到需当日调用 3 次"],note:"试吃 ¥1.5：注册 ¥0.5 + 进群领取 ¥1。签到需当日调用 3 次。",url:"https://supercandy.love/sign-up?aff=L9w1"},
 {name:"stone",domain:"stoneai.fun",status:"yes",tags:["试吃 ¥1"],url:"https://www.stoneai.fun/sign-up?aff=atSR"},
-{name:"电子蝴蝶",domain:"api.ebutterfly.cc",status:"no",tags:["试吃 ¥1"],url:"https://api.ebutterfly.cc/sign-up?aff=0QKJ"},
 {name:"taicu",domain:"taicu.vip",status:"yes",tags:["试吃 ¥0.5"],note:"试吃共 ¥0.5：注册 ¥0.25，用邀请链接注册额外得 ¥0.25。",url:"https://taicu.vip/sign-up?aff=uwox"},
 {name:"芙卡卡",domain:"api.fuka.win",status:"no",tags:["试吃 ¥4.5","充值比例 1:33.33"],url:"https://api.fuka.win/sign-up?aff=nazu"},
 {name:"预言家",domain:"api.yuyanjia.top",status:"yes",label:"有签到 · 有门槛",tags:["试吃 ¥0.25","签到需昨天消费 ¥0.1"],note:"试吃 ¥0.25 需通过邀请链接注册。",url:"https://api.yuyanjia.top/sign-up?aff=Uydh"},
 {name:"ekan8",domain:"api.ekanw.com",status:"no",tags:["试吃 ¥2",{deal:"累充 ¥50，全场 95 折"}],note:"试吃共 ¥2：注册得 ¥1，用邀请链接注册额外得 ¥1。",url:"https://api.ekanw.com/sign-up?aff=9xVc"},
 {name:"月栖",domain:"yueqiai.top",status:"yes",label:"有签到",tags:["签到需前一天调用 API","试吃 ¥1.5",{deal:"累充 ¥50 升 VIP"}],url:"https://yueqiai.top/sign-up?aff=BKYk"},
-{name:"梨叙",domain:"api.xrl.org.cn",status:"yes",tags:["试吃 ¥0.5"],url:"https://api.xrl.org.cn/sign-up?aff=aj8E"},
 {name:"狸猫",domain:"limao-api.com",status:"yes",tags:["试吃 ¥1",{deal:"10 元以上充值赠 10%"},{deal:"累充 ฅ50 升 VIP·晨光，全站 98 折"},{deal:"累充 ฅ150 升 SVIP·星光，95 折"}],url:"https://limao-api.com/sign-up?aff=2Ql5"},
 {name:"小鸡农场",domain:"aws.ckffai.com",status:"no",tags:["试吃 ¥0.5"],url:"https://aws.ckffai.com/sign-up?aff=esvF"},
 {name:"白柚猫",domain:"api.baiyounico.xyz",status:"yes",tags:["试吃 ¥0.5"],note:"试吃 ¥0.5。福利分组：gemini-4-argon / carbon / neon ¥0.06/次，gemini-3.8-flash ¥0.008/次。",url:"https://api.baiyounico.xyz/sign-up?aff=GipQ"},
 {name:"悦",domain:"ybird.top",status:"no",tags:["试吃 ¥0.1"],url:"https://ybird.top/sign-up?aff=skcX"},
 {name:"似的小饭锅",domain:"relay.qianyuan.online",status:"no",tags:["试吃 ¥1.2"],url:"https://relay.qianyuan.online/sign-up?aff=fMj8"},
-{name:"云彩",domain:"yuncai.dev",status:"no",tags:["试吃 ¥1"],note:"试吃 ¥1。",url:"https://yuncai.dev/sign-up?aff=ywQM"},
+{name:"云彩",domain:"yuncaiapi.com",status:"no",tags:["试吃 ¥1"],note:"试吃 ¥1。",url:"https://yuncaiapi.com/sign-up?aff=ywQM"},
 {name:"艾莉丝",domain:"api.ailisi.uk",status:"yes",tags:["试吃 ¥2"],note:"试吃 ¥2：需要进群领取。",url:"https://api.ailisi.uk/sign-up?aff=VoFk"},
 {name:"passion",domain:"api.passionapi.com",status:"yes",tags:["签到门槛高","试吃 ¥3"],note:"试吃 ¥3（站内 $15，按充值比例 1:5 换算）：个人设置页点「领取试吃」，验证过的数字 QQ 邮箱账号可直接申请。签到资格：累计充值满 ¥50 或累计消费满 ¥25；有资格后还需今日调用满 5 次 API 才能签到。",url:"https://api.passionapi.com/register?aff=VEP9EBZKQ3BS"},
 {name:"空悲切",domain:"空悲惬.com",status:"no",tags:["试吃 ¥1"],url:"https://api.xn--lbr707ayot.com/sign-up?aff=ntG6"},
@@ -284,7 +283,6 @@ const sites=[
 {name:"长春叙",domain:"changchunxu.si",status:"no",label:"已关闭注册",tags:["试吃 ¥1.01","使用邀请链接额外获试吃 ¥0.5",{deal:"每周六、日充值满 10 元 9 折"},"单笔充值满 20 元送额度"],note:"试吃共 ¥1.01：注册得 ¥0.51，用邀请链接注册额外得 ¥0.5。",url:"https://changchunxu.si/sign-up?aff=SGEP"},
 {name:"Jammy 果酱",domain:"api.jammy.one",status:"no",label:"已关闭注册",tags:["试吃 ¥1"],url:"https://api.jammy.one/sign-up?aff=bAIk"},
 {name:"sora",domain:"api.usora.net",status:"no",label:"已关闭注册",tags:["试吃 ¥3.8"],note:"试吃共 ¥3.8：注册得 ¥1.8，剩下的 ¥2 要进群领取。",url:"https://api.usora.net/sign-up?aff=PHUt"},
-{name:"大肘子",domain:"api.eppppp.top",status:"yes",label:"已关闭注册",tags:["试吃 ¥1.5","使用邀请链接额外获试吃 ¥1"],note:"试吃共 ¥1.5：注册得 ¥0.5，用邀请链接注册额外得 ¥1。",url:"https://api.eppppp.top/sign-up?aff=NkcX"},
 {name:"Noir",domain:"noir.blacknoir.cn",status:"yes",label:"已关闭注册",tags:["有试吃",{deal:"累充 ¥60 升 VIP，全场 92 折"}],url:"https://noir.blacknoir.cn/sign-up?aff=1B5N"},
 {name:"星期五",domain:"cn.fri5.top",status:"yes",label:"已关闭注册",tags:["签到需充值满 ¥5","试吃 ¥2"],url:"https://cn.fri5.top/sign-up?aff=XkzT"},
 {name:"rua",domain:"api.rua.chat",status:"yes",label:"已关闭注册",tags:[],url:"https://api.rua.chat/sign-up?aff=nXvq"},
@@ -303,6 +301,9 @@ const sites=[
 {name:"梧桐",domain:"api2.wtxiaoyuan.top",status:"yes",label:"已关闭注册",tags:["试吃 ¥0.5"],note:"试吃 ¥0.5 需注册三天内进群领取，逾期就没有了。",url:"https://api2.wtxiaoyuan.top/register?aff=dp66"},
 {name:"萨摩耶耶",domain:"samoyeye.com",status:"yes",label:"已关闭注册",tags:["试吃 ¥1"],note:"试吃 ¥1 需进群领取：基础 ¥0.5 + 用邀请链接注册额外 ¥0.5。",url:"https://samoyeye.com/sign-up?aff=1vye"},
 {name:"DVA",domain:"dva.mo.cn",status:"no",label:"已关闭注册",tags:["试吃 ¥0.5"],url:"https://dva.mo.cn/sign-up?aff=UEqz"},
+{name:"16z",domain:"api16z.com",status:"no",label:"已关闭注册",tags:["试吃 ¥0.5"],url:"https://api16z.com/sign-up?aff=a02I"},
+{name:"电子蝴蝶",domain:"api.ebutterfly.cc",status:"no",label:"已关闭注册",tags:["试吃 ¥1"],url:"https://api.ebutterfly.cc/sign-up?aff=0QKJ"},
+{name:"梨叙",domain:"api.xrl.org.cn",status:"yes",label:"已关闭注册",tags:["试吃 ¥0.5"],url:"https://api.xrl.org.cn/sign-up?aff=aj8E"},
 {name:"AnAn",domain:"api.waianan.com",status:"no",label:"注册未开放",tags:["试吃 ¥0.5"],url:"https://api.waianan.com/sign-up?aff=UBgK"}
 ];
 const $=id=>document.getElementById(id),pad=n=>String(n).padStart(2,'0'),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
