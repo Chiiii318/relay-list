@@ -168,6 +168,32 @@ header{padding-bottom:18px;border-bottom-color:#dedbcf}.wordmark{font-size:19px;
 // 新增站点只需在此数组加一项，统计、筛选计数、头像都会自动更新。
 // 数组按名称拼音首字母排列。t 里的 {deal:"…"} 表示限时/活动类优惠（金色标签）。
 const sites=[
+{name:"秋明",domain:"qiuming-web.com",status:"no",tags:["试吃 ¥0.5"],url:"https://qiuming-web.com/register?aff=9WXXV8GTYW3D"},
+{name:"悠岚",domain:"api.ulastai.com",status:"no",tags:["试吃待确认"],url:"https://api.ulastai.com/sign-up?aff=HKmu"},
+{name:"美年达",domain:"meinianda.top",status:"no",tags:["试吃 ¥2","需进群领取"],note:"试吃 ¥2 需进群领取。",url:"https://meinianda.top/sign-up?aff=nmbl"},
+{name:"小流云",domain:"ai.xlyun.pro",status:"yes",label:"有签到 · 有门槛",tags:["试吃 ¥0.2","充值比例 1:100","签到需前一天有消费"],url:"https://ai.xlyun.pro/sign-up?aff=EUDJ"},
+{name:"Starchen",domain:"api.starchenapi.xyz",status:"yes",label:"有签到 · 有门槛",tags:["试吃 ¥0.5","签到需充值"],note:"试吃 ¥0.5：注册 ¥0.2 + 首次调用 ¥0.3。充值后可签到。",url:"https://api.starchenapi.xyz/sign-up?aff=nAbJ"},
+{name:"佛爷",domain:"988665.xyz",status:"no",tags:["试吃待确认"],url:"https://988665.xyz/sign-up?aff=kse6"},
+{name:"雪绒驿站",domain:"api.xuerongyizhan.cloud",status:"no",tags:["试吃 ¥1","需进群领取"],note:"试吃 ¥1 需进群领取。",url:"https://api.xuerongyizhan.cloud/sign-up?aff=FANB"},
+{name:"Summer",domain:"api.summerstation.online",status:"no",tags:["试吃待确认"],url:"https://api.summerstation.online/sign-up?aff=6X5Y"},
+{name:"词元神",domain:"api.ciyuanshen.top",status:"yes",label:"有签到 · 有门槛",tags:["试吃 ¥0.5","签到需当日有调用"],url:"https://api.ciyuanshen.top/sign-up?aff=RmQQ"},
+{name:"吉良酒馆",domain:"jiliangjiying.com",status:"yes",label:"有签到",tags:["试吃 ¥3","需进群领取"],note:"试吃 ¥3 需进群领取：注册 ¥2 + 进群 ¥1。",url:"https://jiliangjiying.com/v5/register?invite=0ED04D2C28"},
+{name:"Zero",domain:"000ai.net",status:"yes",label:"有签到",tags:["试吃待确认"],url:"https://000ai.net/sign-up?aff=VOK8"},
+{name:"6789",domain:"www.6789api.top",status:"yes",label:"有签到",tags:["试吃 ¥0.3"],url:"https://www.6789api.top/sign-up?aff=gfak"},
+{name:"BearLab",domain:"bearlab.ai",status:"no",tags:["试吃 ¥0.1"],url:"https://bearlab.ai/sign-up?aff=JZrr"},
+{name:"MeMe",domain:"api.memeapi.top",status:"no",tags:["试吃 ¥0.1"],url:"https://api.memeapi.top/sign-up?aff=oUlT"},
+{name:"FuFu",domain:"token.fufuflower.top",status:"yes",label:"有签到",tags:["试吃待确认"],url:"https://token.fufuflower.top/sign-up?aff=5coy"},
+{name:"漂流瓶",domain:"plp666.com",status:"no",tags:["试吃 ¥0.8"],url:"https://plp666.com/sign-up?aff=Yv9Y"},
+{name:"谪星都",domain:"azhexing.com",status:"no",tags:["试吃待确认"],url:"https://azhexing.com/register?aff=fPUY"},
+{name:"AIMQ",domain:"api.aimq.top",status:"no",tags:["试吃 ¥0.5"],url:"https://api.aimq.top/sign-up?aff=e1HD"},
+{name:"神秘的酒馆",domain:"hb.dockerspeeds.asia",status:"no",tags:["试吃 ¥0.1"],url:"https://hb.dockerspeeds.asia/sign-up?aff=ZHC1"},
+{name:"方糖",domain:"api.linmo.loc.cc",status:"yes",label:"有签到",tags:["试吃 ¥1"],url:"https://api.linmo.loc.cc/sign-up?aff=YZyB"},
+{name:"MixFlow Router",domain:"llm.mixapi.top",status:"no",tags:["试吃待确认"],url:"https://llm.mixapi.top/sign-up?aff=HQoC"},
+{name:"parinax",domain:"parinax.com",status:"no",tags:["试吃 ¥1"],url:"https://parinax.com/sign-up?aff=IR46"},
+{name:"星期天 Weekly Day",domain:"www.weekly-day.top",status:"no",tags:["试吃 ¥1"],url:"https://www.weekly-day.top/sign-up?aff=QsB6"},
+{name:"哈基鱼",domain:"us.qwecc.icu",status:"no",tags:["试吃 ¥1"],url:"https://us.qwecc.icu/sign-up?aff=QtuO"},
+{name:"不是药神",domain:"notyaoshen.com",status:"yes",label:"有签到",tags:["试吃 ¥2"],url:"https://notyaoshen.com/register?aff=SAPXAH285HJS"},
+{name:"鼠鼠云",domain:"shushuyun.top",status:"no",tags:["试吃 ¥1"],url:"https://shushuyun.top/sign-up?aff=JzNf"},
 {name:"十二月",domain:"shieryue.org",status:"yes",label:"有签到",tags:["试吃 ¥0.5"],url:"https://shieryue.org/sign-up?aff=Rr1D"},
 {name:"鹊桥",domain:"queqiaoapi.com",status:"no",tags:["试吃待确认"],url:"https://queqiaoapi.com/sign-up?aff=y2OV"},
 {name:"聚萌岛",domain:"jucute.online",status:"yes",tags:["试吃 ¥1"],note:"试吃共 ¥1：注册得 ¥0.5，用邀请链接注册额外得 ¥0.5。",url:"https://jucute.online/sign-up?aff=zAkv"},
@@ -316,6 +342,7 @@ const sites=[
 {name:"艾莉丝",domain:"api.ailisi.uk",status:"yes",label:"已关闭注册",tags:["试吃 ¥2"],note:"试吃 ¥2：需要进群领取。",url:"https://api.ailisi.uk/sign-up?aff=VoFk"},
 {name:"语渡",domain:"yuduapi.pro",status:"yes",label:"已关闭注册",tags:["试吃 ¥1.5"],note:"试吃 ¥1.5：注册 ¥0.5 + 进群领取 ¥1。充值比例 1:10。",url:"https://yuduapi.pro/sign-up?aff=5Ony"},
 {name:"叽歪歪",domain:"open.jihh985.cc",status:"yes",label:"已关闭注册",tags:["签到需体验 ≥1 次对话或累计充值 ≥¥5 解锁","试吃 ¥0.5"],note:"试吃 ¥0.5，需用邀请链接注册。",url:"https://open.jihh985.cc/register?aff=ME9e"},
+{name:"茉莉酒馆",domain:"mollytavern.com",status:"no",label:"已关闭注册",tags:["试吃 ¥0.2"],url:"https://mollytavern.com/register?aff=ZRBWD5NEUXYG"},
 {name:"AnAn",domain:"api.waianan.com",status:"no",label:"注册未开放",tags:["试吃 ¥0.5"],url:"https://api.waianan.com/sign-up?aff=UBgK"}
 ];
 const $=id=>document.getElementById(id),pad=n=>String(n).padStart(2,'0'),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
